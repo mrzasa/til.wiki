@@ -5,5 +5,8 @@ Welcome to the til wiki!
 * vim: `gt` opens file under the cursor. In vim-rails it recognizes partials (http://vim.wikia.com/wiki/Open_file_under_cursor)
 * jquery: `$.extend` is mutable: $.extend(a, {key: 'value'}) changes `a`. To make it immutable, use empty object as first param: b = $.extend({}, a, {key: 'value'})
 
-## 3.01.2016
+## 3.01.2017
 * docker: `docker-compose up` does not rebuild image. To rebuild one need to run `docker-compose build`
+
+## 10.01.2017
+* HTTP/JS: when server responds with 304 Not Modified, JS receives 200 OK with cached content from the browser (http://stackoverflow.com/a/12501696/580346)
