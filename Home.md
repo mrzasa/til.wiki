@@ -15,3 +15,5 @@
 * git: `git add -p` lets you interactively choose changes to be added
 * git: `git commit --fixup <commit_id>`   makes a commit message `commit_id` `fixup! <old commit message>` and marks it for rebasing (https://robots.thoughtbot.com/autosquashing-git-commits) :arrow_right:  need to read more 
  
+## 21.01.2017
+* css: `text-shadow` adds a border to font https://developer.mozilla.org/pl/docs/Web/CSS/text-shadow
