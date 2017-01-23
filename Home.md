@@ -17,3 +17,6 @@
  
 ## 21.01.2017
 * css: `text-shadow` adds a border to font https://developer.mozilla.org/pl/docs/Web/CSS/text-shadow
+
+## 23.01.2017
+* git: find the first commit in the branch  `git log master..branch --oneline | tail -1` http://stackoverflow.com/a/32870852/580346
