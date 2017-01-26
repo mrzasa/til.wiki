@@ -22,4 +22,4 @@
 * git: find the first commit in the branch  `git log master..branch --oneline | tail -1` http://stackoverflow.com/a/32870852/580346
 
 ## 26.01.2017
-* git: squash a branch with merge commits, assuming you want to merge it to master: `git rebase -i master`
+* git: squash a branch with merge commits, assuming you want to merge it to master: `git rebase -i master` http://stackoverflow.com/a/39407039/580346
