@@ -23,3 +23,6 @@
 
 ## 26.01.2017
 * git: squash a branch with merge commits, assuming you want to merge it to master: `git rebase -i master` http://stackoverflow.com/a/39407039/580346
+
+## 3.02.2017
+* mongoid: embedded relationships are eager loaded by default, one needs to exclude them explicitly. It works on multiple levels so a huge object trees may be fetched from the DB (by @stulentsev)
