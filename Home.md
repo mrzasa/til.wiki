@@ -26,3 +26,11 @@
 
 ## 3.02.2017
 * mongoid: embedded relationships are eager loaded by default, one needs to exclude them explicitly. It works on multiple levels so a huge object trees may be fetched from the DB (by @stulentsev)
+
+## 9.10.2017
+* mongoid: timestamps (e.g. `created_at`) are set by the library, not the DB. Because of that when we have multiple clients (e.g. multiple heroku dynos) we cannot rely on timestamps for chronological total ordering (https://github.com/mongodb/mongoid/blob/master/lib/mongoid/timestamps/created.rb#L25)
+* mongo: `ObjectID` used as default id has timestamp with 1-second precision; to avoid sub-second collisions, it has a random number part; Because of that random part one cannot use it for chronological order. (http://stackoverflow.com/a/24886642/580346)
+* mongo: `BSON::Timestamp` is a mongo-internal timestamp datatype. It  has two parts: 32-bit `timestamp` with 1-second resolution and 32-bit `increment` that is a monotonic counter. If timestamp is is left empty, mongo sets it automatically (in Ruby: `BSON::Timestamp.new(0,0)`). It can be used to provide total chronological order inside one mongo instance.  :arrow_right: what if db is sharded? (https://docs.mongodb.com/manual/reference/bson-types/#timestamps)
+
+## 10.02.2017
+* mongo: to update document `_id` document must be copied and the old one deleted (http://stackoverflow.com/questions/4012855/how-update-the-id-of-one-mongodb-document). If one wants to change `_id` type must-do it migration of the old data to have consistent ids :wink:.
