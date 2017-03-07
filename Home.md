@@ -34,3 +34,15 @@
 
 ## 10.02.2017
 * mongo: to update document `_id` document must be copied and the old one deleted (http://stackoverflow.com/questions/4012855/how-update-the-id-of-one-mongodb-document). If one wants to change `_id` type must-do it migration of the old data to have consistent ids :wink:.
+
+## 7.03.2017
+* ruby: transforming a hash into hash:
+```
+> {a: 1, b:2, c:2}.map{|k,v| [k, 2*v]}.to_h
+# => {:a=>2, :b=>4, :c=>4}
+> {a: 1, b:2, c:2}.reduce({}){|hh,(k,v)| hh.merge(k => 2*v)   }
+# => {:a=>2, :b=>4, :c=>4}
+```
+  * http://blog.lerner.co.il/creating-ruby-hashes-reduce/
+  * http://stackoverflow.com/questions/3728014/sum-the-value-of-array-in-hash
+  * http://chrisholtz.com/blog/lets-make-a-ruby-hash-map-method-that-returns-a-hash-instead-of-an-array/
