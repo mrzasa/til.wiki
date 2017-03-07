@@ -46,3 +46,5 @@
   * http://blog.lerner.co.il/creating-ruby-hashes-reduce/
   * http://stackoverflow.com/questions/3728014/sum-the-value-of-array-in-hash
   * http://chrisholtz.com/blog/lets-make-a-ruby-hash-map-method-that-returns-a-hash-instead-of-an-array/
+
+* use hash as replacement argument in `String#gsub`: http://batsov.com/articles/2013/10/03/using-rubys-gsub-with-a-hash/
