@@ -48,3 +48,7 @@
   * http://chrisholtz.com/blog/lets-make-a-ruby-hash-map-method-that-returns-a-hash-instead-of-an-array/
 
 * use hash as replacement argument in `String#gsub`: http://batsov.com/articles/2013/10/03/using-rubys-gsub-with-a-hash/
+
+## 10.03.2017
+* bash: `less -R` `less` with colours
+* bash: `less -m` `less` with percentage
