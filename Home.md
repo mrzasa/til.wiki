@@ -52,3 +52,6 @@
 ## 10.03.2017
 * bash: `less -R` `less` with colours
 * bash: `less -m` `less` with percentage
+
+## 29.03.2017
+* jQuery: get value from checkbox: `#div_id input:checked`
