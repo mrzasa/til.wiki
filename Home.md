@@ -60,3 +60,4 @@
 * regexp: optimization in repeated groups: `/(\d++,)/` can be 100x faster than `/d+,/`
   * http://www.regular-expressions.info/possessive.html
   * http://www.regular-expressions.info/atomic.html
+  * http://www.regular-expressions.info/catastrophic.html
