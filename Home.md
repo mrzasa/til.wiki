@@ -61,3 +61,5 @@
   * http://www.regular-expressions.info/possessive.html
   * http://www.regular-expressions.info/atomic.html
   * http://www.regular-expressions.info/catastrophic.html
+## 30.05.2017
+* regexp performance: https://swtch.com/~rsc/regexp/regexp1.html
