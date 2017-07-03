@@ -66,7 +66,7 @@
 ## 3.07.2017
 Carrierwave content type detection
 ```
-From: /home/textmaster/vendor/bundle/gems/carrierwave-0.11.2/lib/carrierwave/sanitized_file.rb @ line 247:
+From: vendor/bundle/gems/carrierwave-0.11.2/lib/carrierwave/sanitized_file.rb @ line 247:
 Owner: CarrierWave::SanitizedFile
 Visibility: public
 Number of lines: 6
@@ -78,3 +78,19 @@ def content_type
     mime_types_content_type
 end
 ```
+```
+From: vendor/bundle/gems/carrierwave-0.11.2/lib/carrierwave/sanitized_file.rb @ line 317:
+Owner: CarrierWave::SanitizedFile
+Visibility: private
+Number of lines: 5
+
+def mime_magic_content_type
+  MimeMagic.by_magic(File.open(path)).try(:type) if path
+rescue Errno::ENOENT
+  nil
+end
+```
+```
+ MimeMagic.add 'application/octet-stream', extension: 'bin'
+```
+https://github.com/minad/mimemagic/blob/master/lib/mimemagic.rb
