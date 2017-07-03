@@ -63,3 +63,18 @@
   * http://www.regular-expressions.info/catastrophic.html
 ## 30.05.2017
 * regexp performance: https://swtch.com/~rsc/regexp/regexp1.html
+## 3.07.2017
+Carrierwave content type detection
+```
+From: /home/textmaster/vendor/bundle/gems/carrierwave-0.11.2/lib/carrierwave/sanitized_file.rb @ line 247:
+Owner: CarrierWave::SanitizedFile
+Visibility: public
+Number of lines: 6
+
+def content_type
+  @content_type ||=
+    existing_content_type ||
+    mime_magic_content_type ||
+    mime_types_content_type
+end
+```
