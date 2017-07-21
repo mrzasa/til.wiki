@@ -94,3 +94,15 @@ end
  MimeMagic.add 'application/octet-stream', extension: 'bin'
 ```
 https://github.com/minad/mimemagic/blob/master/lib/mimemagic.rb
+
+## 20.07.2017
+mongodb: documents can expire if you use TTL index:
+
+in mongoid:
+```
+index({ base_date_for_ttl: 1 }, { expire_after_seconds: 1.day, background: true }) 
+```
+Document will expire after 1 day after `base_date_for_ttl`. If you set `base_date_for_ttl` to nil, document will not expire.
+
+* https://docs.mongodb.com/manual/tutorial/expire-data/
+* https://docs.mongodb.com/manual/core/index-ttl/
