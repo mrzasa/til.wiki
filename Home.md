@@ -106,3 +106,12 @@ Document will expire after 1 day after `base_date_for_ttl`. If you set `base_dat
 
 * https://docs.mongodb.com/manual/tutorial/expire-data/
 * https://docs.mongodb.com/manual/core/index-ttl/
+
+## 26.07.2017
+### CarrierWave
+`CarrierWave::SanitizedFile` ([source](https://github.com/carrierwaveuploader/carrierwave/blob/3c57a0fa4357383b631a42cf2534e441480e1885/lib/carrierwave/sanitized_file.rb)) is a representation of file on file system. It is created by:
+  * `CarrierWave::Cache#cache!` [source](https://github.com/carrierwaveuploader/carrierwave/blob/758d2f74214dd285d72c55303fd9fde782156238/lib/carrierwave/uploader/cache.rb#L119)
+  * `CarrierWave::Cache#sanitized_file` [source](https://github.com/carrierwaveuploader/carrierwave/blob/758d2f74214dd285d72c55303fd9fde782156238/lib/carrierwave/uploader/cache.rb#L80)
+  * `CarrierWave::Storage:File#retrieve_from_cache!` [source](https://github.com/carrierwaveuploader/carrierwave/blob/fa9d1e3d301b03cf2e8457a530c162265f439bf2/lib/carrierwave/storage/file.rb#L87)
+
+It does filename [sanitization](https://github.com/carrierwaveuploader/carrierwave/blob/3c57a0fa4357383b631a42cf2534e441480e1885/lib/carrierwave/sanitized_file.rb#L326) replacing special chars with underscore basing on a [regexp](https://github.com/carrierwaveuploader/carrierwave/blob/3c57a0fa4357383b631a42cf2534e441480e1885/lib/carrierwave/sanitized_file.rb#L29) that can be overridden by `CarrierWave::SanitizedFile.sanitize_regexp=/some_regexp/`.
