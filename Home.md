@@ -117,7 +117,7 @@ Document will expire after 1 day after `base_date_for_ttl`. If you set `base_dat
 It does filename [sanitization](https://github.com/carrierwaveuploader/carrierwave/blob/3c57a0fa4357383b631a42cf2534e441480e1885/lib/carrierwave/sanitized_file.rb#L326) replacing special chars with underscore basing on a [regexp](https://github.com/carrierwaveuploader/carrierwave/blob/3c57a0fa4357383b631a42cf2534e441480e1885/lib/carrierwave/sanitized_file.rb#L29) that can be overridden by `CarrierWave::SanitizedFile.sanitize_regexp=/some_regexp/`.
 
 ## 27.07.2017
-XML defines only 5 named entities, other are not allowed. Use numeric enities or regular UTF if you need (https://stackoverflow.com/a/4787716/580346).
+XML defines only 5 named entities, other are not allowed (`&amp;`, `&lt;`, `&gt;`, `&apos;` and `&quot;`). Use numeric enities or regular UTF if you need (https://stackoverflow.com/a/4787716/580346).
 
 Nokogiri parses invalid XML with entity differently depending on Ruby interpreter.
 MRI (skips entity): 
