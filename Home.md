@@ -155,8 +155,7 @@ $ docker-compose build container
 $ docker-compose run container bash
 
 # docker shell
-$ JRUBY_OPTS='-J-Dcom.sun.management.jmxremote -J-Dcom.sun.management.jmxremote.port=9010  -J-Dcom.sun.management.jmxremote.rmi.port=9010  -J-Djava.rmi.server.hostname=192.168.0.105 -J-Dcom.sun.management.jmxremote.local.only=false -J-Dcom.sun.management.jmxremote.authenticate=false -J-Dcom.sun.management.jmxremote.ssl=false    -J-Xss40920k' pry
-^Croot@337a4e03ee26:~# JRUBY_OPTS='-J-Dcom.sun.management.jmxremote -J-Dcom.sun.management.jmxremote.port=9010  -J-Dcom.sun.management.jmxrete.rmi.port=9010   -J-Dcom.sun.management.jmxremote.local.only=false -J-Dcom.sun.management.jmxremote.authenticate=false -J-Dcom.sun.management.jmxremote.ssl=false' pry
+$ JRUBY_OPTS='-J-Dcom.sun.management.jmxremote -J-Dcom.sun.management.jmxremote.port=9010  -J-Dcom.sun.management.jmxrete.rmi.port=9010   -J-Dcom.sun.management.jmxremote.local.only=false -J-Dcom.sun.management.jmxremote.authenticate=false -J-Dcom.sun.management.jmxremote.ssl=false ' pry
 
 ```
 
