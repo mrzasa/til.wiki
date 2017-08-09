@@ -138,3 +138,29 @@ JRuby parses it as `EntityReferenceNode`
   })
 ```
 Why should you care? Because you could assume that `Al&eacute;e` will be a single text node (like I did).
+
+## 09.08.2017
+### Connect JMX monitoring to JRuby on docker
+e.g. [VisualVM](https://visualvm.github.io/)
+```
+# Dockerfile
+EXPOSE 9010
+#docker-compose.yml
+container:
+  ports:
+    9010:9010
+
+# host shell
+$ docker-compose build container
+$ docker-compose run container bash
+
+# docker shell
+$ JRUBY_OPTS='-J-Dcom.sun.management.jmxremote -J-Dcom.sun.management.jmxremote.port=9010  -J-Dcom.sun.management.jmxremote.rmi.port=9010  -J-Djava.rmi.server.hostname=192.168.0.105 -J-Dcom.sun.management.jmxremote.local.only=false -J-Dcom.sun.management.jmxremote.authenticate=false -J-Dcom.sun.management.jmxremote.ssl=false    -J-Xss40920k' pry
+^Croot@337a4e03ee26:~# JRUBY_OPTS='-J-Dcom.sun.management.jmxremote -J-Dcom.sun.management.jmxremote.port=9010  -J-Dcom.sun.management.jmxrete.rmi.port=9010   -J-Dcom.sun.management.jmxremote.local.only=false -J-Dcom.sun.management.jmxremote.authenticate=false -J-Dcom.sun.management.jmxremote.ssl=false' pry
+
+```
+
+In VisualVM: Local -> ADD JMX Connection -> `localhost:9010`
+
+http://www.ethanjoachimeldridge.info/tech-blog/connect-visualvm-docker
+https://stackoverflow.com/questions/35466461/how-to-connect-with-jmx-from-host-to-docker-container-in-docker-machine
