@@ -163,3 +163,13 @@ In VisualVM: Local -> ADD JMX Connection -> `localhost:9010`
 
 http://www.ethanjoachimeldridge.info/tech-blog/connect-visualvm-docker
 https://stackoverflow.com/questions/35466461/how-to-connect-with-jmx-from-host-to-docker-container-in-docker-machine
+
+## 13.11.2017
+Dynamic list of ignored errors
+```
+def do_something(ignored_errors)
+ # do something, e.g. call a callable passed in arguments
+rescue
+  raise unless ignored_errors.any? { |error_class| e.is_a?(error_class) }
+end
+```
