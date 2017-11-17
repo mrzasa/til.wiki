@@ -173,3 +173,9 @@ rescue
   raise unless ignored_errors.any? { |error_class| e.is_a?(error_class) }
 end
 ```
+
+## 17.11.2017
+Find files with a given pattern and replace that pattern. Useful for renaming Rails resource
+```
+find . -name 'user_import*' -exec bash -c 'mv $0 ${0/import/set}' {} \;
+```
