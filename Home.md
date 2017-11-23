@@ -175,7 +175,20 @@ end
 ```
 
 ## 17.11.2017
-Find files with a given pattern and replace that pattern. Useful for renaming Rails resource
+bash,find: Find files with a given pattern and replace that pattern. Useful for renaming Rails resource
 ```
 find . -name 'user_import*' -exec bash -c 'mv $0 ${0/import/set}' {} \;
 ```
+
+## 23.11.2017
+bash: change extensions of all all files in directory
+```
+for f in *.erb; do mv $f ${f/erb/haml}; done
+```
+bash replacements
+```
+$a = "some string"
+echo ${a/some/another}
+# => another string
+```
+http://tldp.org/LDP/abs/html/string-manipulation.html
