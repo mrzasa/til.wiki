@@ -192,3 +192,6 @@ echo ${a/some/another}
 # => another string
 ```
 http://tldp.org/LDP/abs/html/string-manipulation.html
+
+## 29.01.2017
+git: show stash diff `git stash show -p`
