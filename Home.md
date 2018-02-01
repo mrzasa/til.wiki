@@ -197,7 +197,7 @@ http://tldp.org/LDP/abs/html/string-manipulation.html
 git: show stash diff `git stash show -p`
 
 ## 1.02.2018
-ruby, regex: /\s/ regex does not match a non-breaking space (ASCII 160). To match it one needs to use /[[:space:]]/
+ruby, regex: `/\s/` regex does not match a non-breaking space (ASCII 160). To match it one needs to use `/[[:space:]]/`
 ```
 pry(main)> c.ord
 => 160
