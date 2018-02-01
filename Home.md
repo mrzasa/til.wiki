@@ -193,5 +193,16 @@ echo ${a/some/another}
 ```
 http://tldp.org/LDP/abs/html/string-manipulation.html
 
-## 29.01.2017
+## 29.01.2018
 git: show stash diff `git stash show -p`
+
+## 1.02.2018
+ruby, regex: /\s/ regex does not match a non-breaking space (ASCII 160). To match it one needs to use /[[:space:]]/
+```
+pry(main)> c.ord
+=> 160
+pry(main)> c =~ /\s/
+=> nil
+pry(main)> c =~ /[[:space:]]/
+=> 0
+```
