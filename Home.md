@@ -206,3 +206,6 @@ pry(main)> c =~ /\s/
 pry(main)> c =~ /[[:space:]]/
 => 0
 ```
+
+## 18.04.2018
+rspec: with `--bisect` options runs smaller and smaller subsets of test to detect subset that causes blinking failures (e.g. order dependent specs) https://relishapp.com/rspec/rspec-core/v/3-7/docs/command-line/bisect 
