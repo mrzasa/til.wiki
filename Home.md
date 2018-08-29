@@ -209,3 +209,11 @@ pry(main)> c =~ /[[:space:]]/
 
 ## 18.04.2018
 rspec: with `--bisect` options runs smaller and smaller subsets of test to detect subset that causes blinking failures (e.g. order dependent specs) https://relishapp.com/rspec/rspec-core/v/3-7/docs/command-line/bisect 
+
+## 29.08.2018
+ruby: merge with block:
+```
+[2] pry(main)> {a: 1, b:2, c:3}.merge({a:11, dd: 144}){|k,l,v| l+v}
+=> {:a=>12, :b=>2, :c=>3, :dd=>144}
+```
+https://apidock.com/ruby/Hash/merge
