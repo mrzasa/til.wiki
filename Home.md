@@ -217,3 +217,18 @@ ruby: merge with block:
 => {:a=>12, :b=>2, :c=>3, :dd=>144}
 ```
 https://apidock.com/ruby/Hash/merge
+
+## 11.2018
+ruby: [uniq](https://ruby-doc.org/core-2.2.0/Array.html#method-i-uniq) with block let's you define how to compare objects
+
+## 6.12.2018
+rails: active record connection management:
+* https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/ConnectionPool.html#method-i-with_connection
+* https://api.rubyonrails.org/classes/ActiveRecord/ConnectionAdapters/ConnectionHandler.html#method-i-clear_active_connections-21
+* https://gist.github.com/jjb/cacab45cbc5816238b633ed2228c8290
+* http://ruslanledesma.com/2016/04/23/release-connections-thin-and-active-record.html
+* https://github.com/janko-m/sinatra-activerecord/issues/62
+* https://github.com/macournoyer/thin/issues/307
+* https://stackoverflow.com/questions/13675879/activerecordconnectiontimeouterror
+* https://stackoverflow.com/questions/45218189/pgunabletosend-no-connection-to-the-server-in-rails
+* https://stackoverflow.com/questions/11248808/connection-pool-issue-with-activerecord-objects-in-rufus-scheduler !!!
