@@ -235,3 +235,4 @@ rails: active record connection management:
 
 ## 14.03.2019
 * elastic - elastic has low and high disk watermarks to manage shards location; passing the low one causes no more shards allocated on that node, passing the high one  causes migration of the shards (https://www.elastic.co/guide/en/elasticsearch/reference/1.5/index-modules-allocation.html)
+* bundler: if you call `bundle` from Gemfile, and run `bundle exec` you end up with a fork bomb ;-)
