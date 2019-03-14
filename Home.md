@@ -232,3 +232,6 @@ rails: active record connection management:
 * https://stackoverflow.com/questions/13675879/activerecordconnectiontimeouterror
 * https://stackoverflow.com/questions/45218189/pgunabletosend-no-connection-to-the-server-in-rails
 * https://stackoverflow.com/questions/11248808/connection-pool-issue-with-activerecord-objects-in-rufus-scheduler !!!
+
+## 14.03.2019
+* elastic - elastic has low and high disk watermarks to manage shards location; passing the low one causes no more shards allocated on that node, passing the high one  causes migration of the shards (https://www.elastic.co/guide/en/elasticsearch/reference/1.5/index-modules-allocation.html)
