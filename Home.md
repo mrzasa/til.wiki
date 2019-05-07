@@ -242,3 +242,18 @@ Accounting/bookkeeping:
 * https://docs.google.com/document/d/1HDLRa6vKpclO1JtxbGB5NeAYWf8cf1UMGy22o8OZZq4/edit
 * https://docs.google.com/document/d/1qhtirHUzPu7Od7yX3A4kA424tjFCv5Kbi42xj49tKlw/edit#heading=h.2ljj6ge3euas
 * https://django-hordak.readthedocs.io/en/latest/accounting-for-developers.html
+
+# 7.05.2019
+`Rails.application.routes.recognize_path` checks if string is a valid path inside an app. Useful for validating unsafe redirect paths
+```
+[111] pry(main)> Rails.application.routes.recognize_path('/resorts/1')
+=> {:controller=>"resorts", :action=>"show", :id=>"1"}
+[112] pry(main)> Rails.application.routes.recognize_path('/resorts/1/asd')
+ActionController::RoutingError: No route matches "/resorts/1/asd"
+from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_dispatch/routing/route_set.rb:884:in `recognize_path_with_request'
+[113] pry(main)> Rails.application.routes.recognize_path('www.malicious.url')
+ActionController::RoutingError: No route matches "/www.malicious.url"
+from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_dispatch/routing/route_set.rb:884:in `recognize_path_with_request'
+```
+* https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.md
+* https://github.com/OWASP/railsgoat/wiki/A10-Unvalidated-Redirects-and-Forwards-(redirect_to)
