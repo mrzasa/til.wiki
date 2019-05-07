@@ -243,7 +243,7 @@ Accounting/bookkeeping:
 * https://docs.google.com/document/d/1qhtirHUzPu7Od7yX3A4kA424tjFCv5Kbi42xj49tKlw/edit#heading=h.2ljj6ge3euas
 * https://django-hordak.readthedocs.io/en/latest/accounting-for-developers.html
 
-# 7.05.2019
+## 7.05.2019
 `Rails.application.routes.recognize_path` checks if string is a valid path inside an app. Useful for validating unsafe redirect paths
 ```
 [111] pry(main)> Rails.application.routes.recognize_path('/resorts/1')
