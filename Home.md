@@ -257,3 +257,6 @@ from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_d
 ```
 * https://github.com/OWASP/CheatSheetSeries/blob/master/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.md
 * https://github.com/OWASP/railsgoat/wiki/A10-Unvalidated-Redirects-and-Forwards-(redirect_to)
+
+## 20.05.2019
+* git: `git whatchanged --since "1 day ago"`
