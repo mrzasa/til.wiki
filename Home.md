@@ -260,3 +260,6 @@ from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_d
 
 ## 20.05.2019
 * git: `git whatchanged --since "1 day ago"`
+
+## 29.05.2019
+* vim: downcase a word `guaw` (https://stackoverflow.com/a/2966034/580346)
