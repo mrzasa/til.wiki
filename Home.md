@@ -270,3 +270,11 @@ from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_d
   * https://git.seveas.net/the-meaning-of-refs-and-refspecs.html
   * https://git-scm.com/book/pl/v2/Git-Internals-The-Refspec
   
+## 14.06.2019
+ruby: `Enumerable#find` accepts callable argument `ifnone` that is called when nothing is find:
+```
+pry(main)> [1,3,5,7,9].find{|e| e.even?}
+# => nil
+pry(main)> [1,3,5,7,9].find(->{99}){|e| e.even?}
+# => 99
+```
