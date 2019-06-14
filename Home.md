@@ -272,6 +272,7 @@ from /home/mrzasa/.rvm/gems/ruby-2.5.3@izydor/gems/actionpack-5.2.2/lib/action_d
   
 ## 14.06.2019
 ruby: `Enumerable#find` accepts callable argument `ifnone` that is called when nothing is find:
+https://ruby-doc.org/core-2.5.3/Enumerable.html#method-i-group_by
 ```
 pry(main)> [1,3,5,7,9].find{|e| e.even?}
 # => nil
