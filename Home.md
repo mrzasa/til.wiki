@@ -279,3 +279,23 @@ pry(main)> [1,3,5,7,9].find{|e| e.even?}
 pry(main)> [1,3,5,7,9].find(->{99}){|e| e.even?}
 # => 99
 ```
+
+## 16.07.2019
+ruby: `method_missing` overrides private methods called directly, but not called with `send`
+
+```
+class B
+   def method_missing(*args)
+     puts args
+   end
+end
+
+pry> B.new.send(:test)
+ArgumentError: wrong number of arguments (given 0, expected 2..3)
+from (pry):32:in `test'
+
+pry> B.new.test
+test
+=> nil
+```
+https://stackoverflow.com/questions/57065292/passing-test-caused-argumenterror-wrong-number-of-arguments-given-0-expected/57065339#57065339
