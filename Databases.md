@@ -1,5 +1,6 @@
 ## How query is handled (Postgres example)
 [Source](https://www.postgresql.org/docs/10/query-path.html)
+
 Connection, parsing, rewriting, planner/optimizer, execution:
 1. Connection - client connects to server and blocks for response, server holds process per user
 2. Parsing - query is parsed and query tree is built
@@ -31,6 +32,13 @@ Indexes can contain additional columns to suppport index-only scans. In [Postgre
 * GiST 
 * [BRIN](https://www.postgresql.org/docs/11/brin-intro.html) - marks block range (consecutive pages) that fulfills a condition, useful if similar values are grouped in the table (e.g. sales events stored by date), may be good solution to speedup full-table scans of big tables.
 
+### Why is my index not used?
+* incorrect column order
+* conflicting conditions in multicolumn index (e.g. one column ordered as index is and another reverse)
+* function used in query
+* index requires filter access to the table (that is slow if many rows are required to fetch), in general - range access to table with fetching multiple rows may be slower than full table scan, because it's random and full scan is sequential
+
+
 ## Read-optimized vs write-optimized data structures
 
 B-trees are updated in-place and they're read optimized. LSM trees are immutable - writes are appended to the end of the file. As a result writes are fast, but reads require merging records.
@@ -40,8 +48,15 @@ B-trees are updated in-place and they're read optimized. LSM trees are immutable
 * https://www.youtube.com/watch?v=wxcCHvQeZ-U
 * RUM conjecture - there are 3 areas of optimization in DB development: Read, Update and Memory (storage), when you optimize 2 of them, the third suffers http://daslab.seas.harvard.edu/rum-conjecture/
 
+## Transactions
+
+ARIES -  Algorithms for Recovery and Isolation Exploiting Semantics, enhanced WAL
+
+
 ## Links
 
+* Must read: http://coding-geek.com/how-databases-work/
+* Architecture of a Database System (Berkeley, 2007) http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf
 * InnoDB internals explained: https://blog.jcole.us/innodb/
 * Book about indexes: https://use-the-index-luke.com/sql/table-of-contents (really good first chapter explaining how B-Tree index works, some good advices later).
 * SQLite optimizer https://www.sqlite.org/optoverview.html
