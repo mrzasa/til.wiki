@@ -1,0 +1,47 @@
+## How query is handled (Postgres example)
+[Source](https://www.postgresql.org/docs/10/query-path.html)
+Connection, parsing, rewriting, planner/optimizer, execution:
+1. Connection - client connects to server and blocks for response, server holds process per user
+2. Parsing - query is parsed and query tree is built
+3. Rewriting - query is rewrote according to rules. I guess some predefined rules are applied, ones that transform a query to equivalent one (at least [SQLite does that](https://www.sqlite.org/optoverview.html#where_clause_analysis)). More importantly, [user-defined rules](https://www.postgresql.org/docs/10/rules.html) are applied. They are used to implement views, they can change query semantics (e.g. by implementing soft deletion).
+4. Planning - planner considers all possibilities for small number of joins, above certain number of joins (default 12), a [genetic algorithm is used](https://www.postgresql.org/docs/11/geqo.html) to choose query plan.
+5. Execution - execution plan is a tree, each node is called recursively and returns only as much as the parent node pulls (that allows returnig partial results early).
+
+## Joins 
+There are 3 main join algorithms: nested loop, hash and merge:
+1. Nested loop. DB takes two relations (tables) and for every element of the right (?) relation iterates over the left relation. Complexity N*M, it's OK if the left relation is small. It enables pipelining - returning early results without loading everything to memory. Improvements - block nested loop, loading records in batches not one by one. The only algorithm available in [SQLite](https://www.sqlite.org/optoverview.html#joins) and [MySQL (!)](https://dev.mysql.com/doc/refman/5.7/en/nested-loop-joins.html). Used
+2. Hash join. DB takes one relation and creates a hash mapping the join column to rest of the columns. There is overhead related to building the hash, also it requires more mem than nested loop. It cannot be (fully?) pipelined - the hash must be built first. Fast for joining big relations
+3. Merge join. If two relations are sorted, this algorithms goes through both of them row by row in a manner similar to merge sort. Fast if relations are already sorted, can be pipelined.
+
+## Indexes
+
+### B-tree indexes
+
+Both B-trees (balanced trees) for searching and linked lists (for sequential/range access). Search complexity log(N) where N is number of rows indexed. 
+
+In multi-column indexes, order of column is important - leading columns cannot be skipped, also orer is important in index/heap access for predicates [book chapter](https://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys). 
+
+Indexes can contain additional columns to suppport index-only scans. In [Postgres](https://www.postgresql.org/docs/11/indexes-index-only-scans.html) it's done with `INCLUDE`.
+
+[In InnoDB everything is a B-tree index](https://blog.jcole.us/2013/01/07/the-physical-structure-of-innodb-index-pages/)
+
+### Postgres
+* B-tree
+* GIN - general inverted index, implemented with b-trees, used for full text search
+* GiST 
+* [BRIN](https://www.postgresql.org/docs/11/brin-intro.html) - marks block range (consecutive pages) that fulfills a condition, useful if similar values are grouped in the table (e.g. sales events stored by date), may be good solution to speedup full-table scans of big tables.
+
+## Read-optimized vs write-optimized data structures
+
+B-trees are updated in-place and they're read optimized. LSM trees are immutable - writes are appended to the end of the file. As a result writes are fast, but reads require merging records.
+
+* https://rkenmi.com/posts/b-trees-vs-lsm-trees
+* Benchmarks by WiredTiger (MongoDB storage engine) that provides both: https://github.com/wiredtiger/wiredtiger/wiki/Btree-vs-LSM 
+* https://www.youtube.com/watch?v=wxcCHvQeZ-U
+* RUM conjecture - there are 3 areas of optimization in DB development: Read, Update and Memory (storage), when you optimize 2 of them, the third suffers http://daslab.seas.harvard.edu/rum-conjecture/
+
+## Links
+
+* InnoDB internals explained: https://blog.jcole.us/innodb/
+* Book about indexes: https://use-the-index-luke.com/sql/table-of-contents (really good first chapter explaining how B-Tree index works, some good advices later).
+* SQLite optimizer https://www.sqlite.org/optoverview.html
