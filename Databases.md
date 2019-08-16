@@ -10,7 +10,7 @@ Connection, parsing, rewriting, planner/optimizer, execution:
 
 ## Joins 
 There are 3 main join algorithms: nested loop, hash and merge:
-1. Nested loop. DB takes two relations (tables) and for every element of the right (?) relation iterates over the left relation. Complexity N*M, it's OK if the left relation is small. It enables pipelining - returning early results without loading everything to memory. Improvements - block nested loop, loading records in batches not one by one. The only algorithm available in [SQLite](https://www.sqlite.org/optoverview.html#joins) and [MySQL (!)](https://dev.mysql.com/doc/refman/5.7/en/nested-loop-joins.html). Used
+1. Nested loop. DB takes two relations (tables) and for every element of the right (?) relation iterates over the left relation. Complexity N*M, it's OK if the left relation is small. It enables pipelining - returning early results without loading everything to memory. Improvements - block nested loop, loading records in batches not one by one. The only algorithm available in [SQLite](https://www.sqlite.org/optoverview.html#joins) and [MySQL (!)](https://dev.mysql.com/doc/refman/5.7/en/nested-loop-joins.html). 
 2. Hash join. DB takes one relation and creates a hash mapping the join column to rest of the columns. There is overhead related to building the hash, also it requires more mem than nested loop. It cannot be (fully?) pipelined - the hash must be built first. Fast for joining big relations
 3. Merge join. If two relations are sorted, this algorithms goes through both of them row by row in a manner similar to merge sort. Fast if relations are already sorted, can be pipelined.
 
