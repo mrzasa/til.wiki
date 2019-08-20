@@ -54,6 +54,11 @@ B-trees are updated in-place and they're read optimized. LSM trees are immutable
 
 ARIES -  Algorithms for Recovery and Isolation Exploiting Semantics, enhanced WAL
 
+## Postgres advisory lock
+
+http://shiroyasha.io/advisory-locks-and-how-to-use-them.html
+
+You lock a number (or a pair of numbers) in the database at session or transaction level. Your app needs to provide those numbers and semantics of the lock. Using that you have a reliable lock in your application without locking a table/record for writing in other places in the app. 
 
 ## Links
 
