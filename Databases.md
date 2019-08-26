@@ -60,6 +60,7 @@ http://shiroyasha.io/advisory-locks-and-how-to-use-them.html
 
 You lock a number (or a pair of numbers) in the database at session or transaction level. Your app needs to provide those numbers and semantics of the lock. Using that you have a reliable lock in your application without locking a table/record for writing in other places in the app. 
 
+
 ## Links
 
 * Must read: http://coding-geek.com/how-databases-work/
@@ -67,3 +68,5 @@ You lock a number (or a pair of numbers) in the database at session or transacti
 * InnoDB internals explained: https://blog.jcole.us/innodb/
 * Book about indexes: https://use-the-index-luke.com/sql/table-of-contents (really good first chapter explaining how B-Tree index works, some good advices later).
 * SQLite optimizer https://www.sqlite.org/optoverview.html
+* Uber postgres to mysql migration: 
+  * response https://use-the-index-luke.com/blog/2016-07-29/on-ubers-choice-of-databases
