@@ -61,6 +61,13 @@ http://shiroyasha.io/advisory-locks-and-how-to-use-them.html
 You lock a number (or a pair of numbers) in the database at session or transaction level. Your app needs to provide those numbers and semantics of the lock. Using that you have a reliable lock in your application without locking a table/record for writing in other places in the app. 
 
 
+## Postgres add column with default
+
+Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table-lock, because table rewrite was needed to set the default value. Now it's done without the lock (default is stored in table metadata).
+
+* https://brandur.org/postgres-default
+
+
 ## Links
 
 * Must read: http://coding-geek.com/how-databases-work/
