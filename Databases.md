@@ -97,3 +97,4 @@ Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table
 * SQLite optimizer https://www.sqlite.org/optoverview.html
 * Uber postgres to mysql migration: 
   * response https://use-the-index-luke.com/blog/2016-07-29/on-ubers-choice-of-databases
+* https://www.depesz.com/tag/unexplainable/ postgres explain explained
