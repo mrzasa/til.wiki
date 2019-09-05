@@ -68,6 +68,26 @@ Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table
 * https://brandur.org/postgres-default
 
 
+## Timezones
+
+### Postgres
+
+* Postgres has two types for timestamps - `timestamp` and `timemestamp with timezone` aka `timstampz`. What is surprising, `timestamp with timezone` doesn't store timezone information. Timezone is added on read, basing on a setting at database/session/query level. 
+* The reasoning behind this choice is that `timestampz` stores point in time, so it doesn't need a timezone. 
+* Timezone is not the same as offset. -0500 may mean different timezones with different rules of daylight saving time. Storing an offset is not enough to have reliable time calculations (because they depend on timezones) and storing a timezone is hard, because they change often and the DB engine would have to update TZ info.
+* Converting `timestampz` to a given timezone with `timezone()` is not immutable, so one cannot build an index on this. Converting `timestamp` to date is indexable, but using this index [may require some tricks](https://gist.github.com/cobusc/5875282)
+
+#### Links
+* https://www.depesz.com/2014/04/04/how-to-deal-with-timestamps/ (must read)
+* https://www.postgresql.org/message-id/flat/BAY178-W3669708526DF1D0A97C3BAC4DA0%40phx.gbl discussion on postgres mailing list explaining timezone design decisions
+* https://phili.pe/posts/timestamps-and-time-zones-in-postgresql/ in Rails context
+* http://blog.untrod.com/2016/08/actually-understanding-timezones-in-postgresql.html
+* https://news.ycombinator.com/item?id=19532090
+* Stackoverflow:
+  * https://stackoverflow.com/questions/9571392/ignoring-time-zones-altogether-in-rails-and-postgresql/9576170#9576170
+  https://stackoverflow.com/questions/20274925/preserve-timezone-in-postgresql-timestamptz-type
+* https://www.postgresql.org/message-id/flat/26503.1083890514%40sss.pgh.pa.us#d81d9a6ceb01c747c1585bafeb72c672
+
 ## Links
 
 * Must read: http://coding-geek.com/how-databases-work/
