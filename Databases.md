@@ -97,6 +97,19 @@ Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table
 
 http://kejser.org/clustered-indexes-vs-heaps/
 
+## Consistency, isolation, determinism
+
+* Isolation says how two concurrent transactions can interfere, if they can see data changed by the other one etc.
+* Consistency (in CAP-like the sense) says when two non-concurrent tranasaction see changed by the other one, when changes become visible
+* _serializable_ isolation doesn't mean that transactions will be processed like in  a deterministic order, but like in _some_ order
+* deterministic databases give the same result for given input, there are no non-deterministic factors like race conditions or deadlocks; once replicas agree on an order of input transactions, they can process them independently; it gives gains, because WAL and concurrency coordination are not requited; a parallel to application patterns - it's like command sourcing vs event sourcing
+
+* https://dbmsmusings.blogspot.com/2019/06/correctness-anomalies-under.html
+* http://dbmsmusings.blogspot.com/2019/07/overview-of-consistency-levels-in.html
+* http://dbmsmusings.blogspot.com/2019/08/an-explanation-of-difference-between.html
+* https://fauna.com/blog/demystifying-database-systems-introduction-to-consistency-levels
+* http://www.cs.umd.edu/~abadi/papers/abadi-cacm2018.pdf
+
 ## Links
 
 * Must read: http://coding-geek.com/how-databases-work/
@@ -107,3 +120,6 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * Uber postgres to mysql migration: 
   * response https://use-the-index-luke.com/blog/2016-07-29/on-ubers-choice-of-databases
 * https://www.depesz.com/tag/unexplainable/ postgres explain explained
+* https://medium.com/@kousiknath/data-structures-database-storage-internals-1f5ed3619d43
+* https://queue.acm.org/detail.cfm?id=1563874 - what is "Big data" what can do wrong
+* https://queue.acm.org/detail.cfm?id=2696453 - chose DB based on required access model
