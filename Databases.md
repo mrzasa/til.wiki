@@ -110,7 +110,32 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * https://fauna.com/blog/demystifying-database-systems-introduction-to-consistency-levels
 * http://www.cs.umd.edu/~abadi/papers/abadi-cacm2018.pdf
 
-## Links
+## CMU Database Group Seminars
+
+### [Databaseology 2015](https://www.youtube.com/playlist?list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y) - embedded databases
+* [Wired Tiger](https://www.youtube.com/watch?v=GkgDDs9EJUw&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=2&t=0s) - gains comparing to mmap2 (twice less storage required), indices not stored on disk; Btress or LSM (as a forest of BTrees); (almost?) no locks
+* [SQLite](https://www.youtube.com/watch?v=gpxnbly9bz4&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=3&t=0s)
+  * huge BLOBS; used by Illustrator to store thumbnails
+  * by default no durablity guarantees
+  * competing for `fopen` not with RDBMSes
+  * important part - frontend: SQL processing, query planning, not the backend (storage)
+  * decoupled, parts can be easily replaced (see BerkeleyDB)
+  * used in some small devices instead of filesystem
+* [LMDB](https://www.youtube.com/watch?v=tEa5sAh-kVk&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=4&t=3037s) 
+  * replaced BerkeleyDB in LDAP
+  * memory-mapped reads
+  * explained why memory-mapped writes are a bad idea (crash in the middle of the flush)
+* [RocksDB](https://www.youtube.com/watch?v=jGCv4r8CJEI&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=5&t=0s)
+  * LSM, 
+  * based on LevelDB, main changes - parallel compression, no mmaping
+  * backend for mysql or mongodb (twice less space than wired tiger)
+* [SQL Anywhere](https://www.youtube.com/watch?v=DUuz1dZPyOw&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=6&t=876s)
+* [BerkeleyDB](https://www.youtube.com/watch?v=HO9UKYomI7c&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=7&t=0s)
+  * read/write locks
+  * huge blobs owing to linked records
+  * BTrees
+  * can be used as a backend for SQLite (Oracle does it)
+## Links 
 
 * Must read: http://coding-geek.com/how-databases-work/
 * Architecture of a Database System (Berkeley, 2007) http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf
