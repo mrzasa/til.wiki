@@ -88,6 +88,15 @@ Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table
   https://stackoverflow.com/questions/20274925/preserve-timezone-in-postgresql-timestamptz-type
 * https://www.postgresql.org/message-id/flat/26503.1083890514%40sss.pgh.pa.us#d81d9a6ceb01c747c1585bafeb72c672
 
+## Heap vs clustered index
+
+* clustered index is used by default in MySQL (tables are structured as btrees) and in MS SQL (yet in this case it can be disabled)
+* heap is used in postgres - data is stored on pages at random, at available space
+* clustered index is good for a lot of ranged scans and fragmented tables (with a lot of deletes)
+* heap is good for table with a lot of appends if the clustered key is sequential - because clustered index will route all writes to a single page; also heap is cheaper if table is accessed through a secondary index - when a secondary index points to the primary index, there are additional hops and disk reads
+
+http://kejser.org/clustered-indexes-vs-heaps/
+
 ## Links
 
 * Must read: http://coding-geek.com/how-databases-work/
