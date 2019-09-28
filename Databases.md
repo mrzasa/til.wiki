@@ -32,7 +32,9 @@ Indexes can contain additional columns to suppport index-only scans. In [Postgre
 * GiST 
 * [BRIN](https://www.postgresql.org/docs/11/brin-intro.html) - marks block range (consecutive pages) that fulfills a condition, useful if similar values are grouped in the table (e.g. sales events stored by date), may be good solution to speedup full-table scans of big tables.
 
-https://www.postgresql.org/docs/11/indexes.html
+Read more:
+* https://www.postgresql.org/docs/11/indexes.html
+* https://postgrespro.com/blog/pgsql/3994098 and next ones
 
 ### Why is my index not used?
 * incorrect column order
