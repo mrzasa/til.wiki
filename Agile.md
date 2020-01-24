@@ -1,3 +1,5 @@
+# Recommended
+
 ## Must reads
 
 * [HBR: Agile at scale](https://hbr.org/2018/05/agile-at-scale) agile in big orgs
@@ -59,3 +61,84 @@
 * Kniberg. Scrum & XP from the Trenches - very interesting (downloadable for free)
 * Kniberg. Kanban and Scrum – making the most of both
 
+---
+
+# Notes
+
+## Agile in general
+
+* Stacey matrix
+  * https://www.praxisframework.org/en/library/stacey-matrix
+
+## Videos
+* [A Retake on the Agile Manifesto](https://youtu.be/zNvmjPzdqKc) - panel with Fowler, Humble and Thomas. Something about agile history, some humour. Really interesting.
+* [ Frankenbuilds; if Agile is so good, why are our Products so bad? • Gabrielle Benefield](https://youtu.be/2JNXx8VdbAE) - deliver value not features
+* [Secrets of High Performing Teams: Science Edition • Jez Humble](https://youtu.be/EmDtmYwDs50) empirical study about effective agile teams. Suprising result - teams that deliver fast and deploy often are the ones that have more stable production (so you don't have to break things to move fast).
+* [Why Scaling Agile Doesn't Work • Jez Humble](https://youtu.be/2zYxWEZ0gYg) - Pareto distribution of feature value
+* [Top 7 Agile Tips I learnt as a Product Manager • Benjamin Mitchell](https://youtu.be/v7bNTqMlq-E)
+* [Continuous Retrospectives • Linda Rising](https://youtu.be/kJBKYAVZf6o)
+* [Agile is Dead • Pragmatic Dave Thomas](https://youtu.be/a-BOSpxYJ9M) what agile really means. Funny and wise.
+* [Software, Faster • Dan North](https://youtu.be/USc-yLHXNUg)
+* [Governing Agile Delivery • Dan North](https://youtu.be/wG-zBVl0A4g)
+
+
+## Experiments
+* [Black Swan Farming using Cost of Delay](https://www.growingagile.co.za/wp-content/uploads/2013/06/Black-Swan-Farming-using-Cost-of-Delay.pdf) cost of delay vs number of features is ~Pareto. by Maersk
+* [Online Controlled Experiments at Large Scale](https://www.researchgate.net/publication/237838282_Online_Controlled_Experiments_at_Large_Scale) We are bad at assessing feature value
+> Tenet 3: We are poor at assessing the value of ideas 
+Features  are  built because  teams believe  they are  useful, yet  in 
+many domains most ideas fail to  improve key metrics. Only one 
+third of the ideas tested at Microsoft improved the metric(s) they 
+were designed  to improve  [5]. Success is even  harder to find  in 
+well-optimized domains like  Bing. Jim  Manzi [17] wrote that  at 
+Google, only “about 10 percent of these [controlled experiments, 
+were] leading to business changes.” Avinash Kaushik wrote in his 
+Experimentation and  Testing primer  [27] that  “80%  of the  time 
+you/we are wrong about what a customer wants.” Mike Moran [28 
+p. 240]  wrote that  Netflix considers  90% of  what they  try to  be 
+wrong. Regis Hadiaris from Quicken Loans wrote that “in the five 
+years I've been running tests, I'm only about as correct in guessing 
+the results as a major league baseball player is in hitting the ball. 
+That's right - I've been doing this for 5 years, and I can only "guess" 
+the outcome of a test  about 33% of the time!” [4]. Dan McKinley 
+at Etsy wrote [29] “nearly everything fails” and “it's been humbling 
+to realize how rare it is for them [features] to succeed on the first 
+attempt. I strongly suspect that this experience is universal, but it is 
+not  universally  recognized  or  acknowledged.”  Finally,  Colin 
+McFarland wrote in the book Experiment! [7 p. 20] “No matter how 
+much you think it’s a no-brainer, how much research you’ve done, 
+or how many competitors are doing it, sometimes, more often than 
+you might think, experiment ideas simply fail.” 
+Not every domain has such poor statistics, but most who have run 
+controlled  experiments  in  customer-facing  web  sites  and 
+applications have experienced this humbling reality: we are poor at 
+assessing the value of ideas.  
+
+## Products & projects
+
+* Honda City/Jazz
+  * https://en.wikipedia.org/wiki/Honda_City
+  * https://en.wikipedia.org/wiki/Honda_City_(AA)
+* Canon AE-1
+  * https://en.wikipedia.org/wiki/Canon_AE-1
+  * http://camera-wiki.org/wiki/Canon_AE-1
+  * http://camera-wiki.org/wiki/Canon_AE-1_Program
+* Fujitsu-Xerox FX-3500 
+  * [Google Books](https://books.google.pl/books?id=Cv3jauxqjiwC&pg=PA19&lpg=PA19&dq=fujitsu+xerox+fx3500&source=bl&ots=4xhy6q_WTA&sig=ACfU3U0MoD9GDQSyxED1FmstiJJ7afhlKg&hl=pl&sa=X&ved=2ahUKEwiapJbBop3nAhXowcQBHRzWDA4Q6AEwCnoECAgQAQ#v=onepage&q=fujitsu%20xerox%20fx3500&f=false)
+* Windows Vista
+  * [What Really Happened with Vista: An Insider’s Retrospective](https://medium.com/@benbob/what-really-happened-with-vista-an-insiders-retrospective-f713ee77c239)
+> By far the biggest problem with Windows releases, in my humble opinion, was the length of each release. On average, a release took about three years from inception to completion but only about six to nine months of that time was spent developing “new” code. The rest of the time was spent in integration, testing, alpha and beta periods — each lasting several months.
+  * [What Really Happened with Vista](https://hackernoon.com/what-really-happened-with-vista-4ca7ffb5a1a)
+## Games
+* Lego
+  * [Lego4Scrum](https://www.lego4scrum.com/)
+  * https://agilestrides.com/training/lego-simulation-scrum-workhop/
+  * [PL] https://agile247.pl/to-o-co-chodzi-z-tym-lego-w-scrumie/
+* Agile games
+  * https://www.tastycupcakes.org/
+  * https://gamestorming.com/35/
+  * https://www.infoq.com/news/2008/10/agile-games/
+  * http://agilecoffee.com/games/
+  * https://www.funretrospectives.com/
+  * https://luis-goncalves.com/agile-retrospectives-ideas-exercises/
+  * https://agilestrides.com/blog/40-ideas-to-spice-up-your-retrospective/
