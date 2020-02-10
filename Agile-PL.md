@@ -4,6 +4,7 @@
 * [HBR: Embracing Agile](https://hbr.org/2016/05/embracing-agile) ogólny opis metodyk zwinnych
 * Takeuchi, Nonaka. [The New New Product Development Game [1986]](https://hbr.org/1986/01/the-new-new-product-development-game) klasyczny opis wczesnych podejść zwinnych, inspiracja dla Scruma
 * [Jak narodził się Scrum, Agile i Lean](http://www.marcinmuras.com/jak-narodzil-sie-scrum-agile-i-lean/)
+* [Blady strach padł na managerów](https://www.michalbartyzel.pl/2019/03/blady-strach-padl-na-managerow.html) o roli managerów w zwinnych organizacjach
 
 ## Agile - ogólnie
  
@@ -29,6 +30,7 @@
 * Dalgarno: [19 characteristics that make agile radically different to what’s gone before](https://medium.com/@markdalgarno/19-characteristics-that-make-agile-radically-different-to-whats-gone-before-af20651b3bf9) o zasadniczych różnica między podejściem zwinnym i klasycznym
 * [Management in Agile](https://ronjeffries.com/articles/015-12/management/) radykalna opinia o roli managerów we wdrażaniu agile i o skalowaniu agile
 * [Why Do Managers Hate Agile?](https://www.forbes.com/sites/stevedenning/2015/01/26/why-do-managers-hate-agile/#7628d9953a57) managerowie a agile
+
 
 ## Retrospektywy
 
