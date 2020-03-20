@@ -299,3 +299,17 @@ test
 => nil
 ```
 https://stackoverflow.com/questions/57065292/passing-test-caused-argumenterror-wrong-number-of-arguments-given-0-expected/57065339#57065339
+
+## 20.03.2020
+ruby: you can pass `keyword_init: true` to struct definition to get keyword arguments in constructor:
+```
+s = Struct.new(:a, :b, keyword_init: true)
+s.new(a:12, b:33)
+# => #<struct  a=12, b=33>
+```
+You can easily add defaults there:
+```
+s = Struct.new(:a, :b, keyword_init: true) { def initialize(a: 1, b:2); super; end  }
+s.new
+# => #<struct  a=1, b=2>
+```
