@@ -99,6 +99,11 @@ Before Postgres 11, `ALTER TABLE ADD COLUMN count bigint DEFAULT 0` caused table
 
 http://kejser.org/clustered-indexes-vs-heaps/
 
+## MVCC
+* http://rhaas.blogspot.com/2018/01/do-or-undo-there-is-no-vacuum.html
+* http://rhaas.blogspot.com/2017/12/mvcc-and-vacuum.html
+* http://amitkapila16.blogspot.com/2015/03/different-approaches-for-mvcc-used-in.html
+
 ## Consistency, isolation, determinism
 
 * Isolation says how two concurrent transactions can interfere, if they can see data changed by the other one etc.
