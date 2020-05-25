@@ -42,7 +42,7 @@
 * [Lego](http://blog.crisp.se/2015/10/28/henrikkniberg/scaling-agile-at-lego): early validation
 * [Lonely Planet](http://lunatractor.com/not-just-an-it-thing-our-book/lonely-planet-legal-affairs-smart-people-lean-work-practices-innovation/)
 
-## Remove work
+## Remote work
 
 * Zapier: [How to manage remote team](https://zapier.com/learn/remote-work/how-manage-remote-team/)
 * [PL] Pankowecki: [Czym jest dla mnie praca zdalna](http://blog.robert.pankowecki.pl/2013/07/pl-czym-jest-dla-mnie-praca-zdalna.html)
