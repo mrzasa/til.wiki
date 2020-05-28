@@ -313,3 +313,17 @@ s = Struct.new(:a, :b, keyword_init: true) { def initialize(a: 1, b:2); super; e
 s.new
 # => #<struct  a=1, b=2>
 ```
+
+## 28.05.2020
+
+ActiveRecord: if you use `having` not followed by aggregation (e.g. `count`), you'll get a list of model instances:
+```
+ParticipantList.left_joins(:participants).group('participant_lists.id').having('count(participant_lists.id) = 3')
+# => [ParticipantList<>, ParticipantList<>, ...]
+
+ParticipantList.left_joins(:participants).group('participant_lists.id').having('count(participant_lists.id) = 3').count
+# => { 123 => 3, 345 => 3, ... }
+
+
+```
+
