@@ -81,6 +81,10 @@
 * [Software, Faster • Dan North](https://youtu.be/USc-yLHXNUg)
 * [Governing Agile Delivery • Dan North](https://youtu.be/wG-zBVl0A4g)
 
+## MVP
+
+* [Kniberg](https://blog.crisp.se/2016/01/25/henrikkniberg/making-sense-of-mvp)
+* [Dropbox](https://techcrunch.com/2011/10/19/dropbox-minimal-viable-product), 3 min video, waiting list from 5k to 75k people
 
 ## Experiments
 * [Black Swan Farming using Cost of Delay](https://www.growingagile.co.za/wp-content/uploads/2013/06/Black-Swan-Farming-using-Cost-of-Delay.pdf) cost of delay vs number of features is ~Pareto. by Maersk
