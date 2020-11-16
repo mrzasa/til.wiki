@@ -327,3 +327,5 @@ ParticipantList.left_joins(:participants).group('participant_lists.id').having('
 
 ```
 
+## 16.11.2020
+* rails: ActiveRecord has interesting features for handling multiple connections to DB (e.g. one model can read from a primary and another one from a replica): https://github.com/rails/rails/blob/master/activerecord/lib/active_record/connection_handling.rb
