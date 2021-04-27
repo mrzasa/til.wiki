@@ -155,3 +155,7 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * https://medium.com/@kousiknath/data-structures-database-storage-internals-1f5ed3619d43
 * https://queue.acm.org/detail.cfm?id=1563874 - what is "Big data" what can do wrong
 * https://queue.acm.org/detail.cfm?id=2696453 - chose DB based on required access model
+
+## Database components
+* https://github.com/greenplum-db/gporca  A modular query optimizer for big data (C++)
+* https://github.com/apache/calcite database components, but without storage (java)
