@@ -142,6 +142,11 @@ http://kejser.org/clustered-indexes-vs-heaps/
   * huge blobs owing to linked records
   * BTrees
   * can be used as a backend for SQLite (Oracle does it)
+
+## Database components
+* https://github.com/greenplum-db/gporca  A modular query optimizer for big data (C++)
+* https://github.com/apache/calcite database components, but without storage (java)
+
 ## Links 
 
 * Must read: http://coding-geek.com/how-databases-work/
@@ -156,6 +161,3 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * https://queue.acm.org/detail.cfm?id=1563874 - what is "Big data" what can do wrong
 * https://queue.acm.org/detail.cfm?id=2696453 - chose DB based on required access model
 
-## Database components
-* https://github.com/greenplum-db/gporca  A modular query optimizer for big data (C++)
-* https://github.com/apache/calcite database components, but without storage (java)
