@@ -41,6 +41,12 @@
 * [ZARA](http://www.forbes.com/sites/stevedenning/2015/03/13/how-agile-and-zara-are-transforming-the-us-fashion-industry/#19443058c557): new collection in 15 days
 * [Lego](http://blog.crisp.se/2015/10/28/henrikkniberg/scaling-agile-at-lego): early validation
 * [Lonely Planet](http://lunatractor.com/not-just-an-it-thing-our-book/lonely-planet-legal-affairs-smart-people-lean-work-practices-innovation/)
+* Bosh: https://corporate-rebels.com/transforming-bosch/
+* SpaceX: https://cliffberg.medium.com/spacexs-use-of-agile-methods-c63042178a33
+* Tesla: 
+  * https://www.linkedin.com/pulse/insights-agile-tesla-joe-justice-hào-lǐ/
+  * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
+
 
 ## Remote work
 
@@ -156,9 +162,3 @@ assessing the value of ideas.
   * https://luis-goncalves.com/agile-retrospectives-ideas-exercises/
   * https://agilestrides.com/blog/40-ideas-to-spice-up-your-retrospective/
 
-## Agile organisation
-* Bosh: https://corporate-rebels.com/transforming-bosch/
-* SpaceX: https://cliffberg.medium.com/spacexs-use-of-agile-methods-c63042178a33
-* Tesla: 
-  * https://www.linkedin.com/pulse/insights-agile-tesla-joe-justice-hào-lǐ/
-  * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
