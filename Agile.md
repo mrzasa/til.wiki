@@ -52,7 +52,10 @@
 
 ## Books
 
+### Agile
+
 * [PL] Chrapko. Scrum. O zwinnym zarządzaniu projektami - very good Polish book about Scrum
+* Appelo. Management 3.0 - wide view of agile management.
 * Sutherland. Scrum: The Art of Doing Twice the Work in Half the Time  - scrum creator's book
 * Derby, Larsen. Agile Retrospectives: Making Good Teams Great - classic
 * Cohn. Agile estimating and planning
@@ -60,6 +63,12 @@
 * Hammarberg, Sunden. Kanban
 * Kniberg. Scrum & XP from the Trenches - very interesting (downloadable for free)
 * Kniberg. Kanban and Scrum – making the most of both
+* Forsgren, Humble, Kim. Accelerate: The Science of Lean Software and DevOps
+
+### Management - Other
+* Buckingham, Coffman. First, Break All the Rules: What the World's Greatest Managers Do Differently
+* Lowney. Heroic Leadership: Best Practices from a 450 Year Old Company That Changed the World
+
 
 ---
 
@@ -146,3 +155,10 @@ assessing the value of ideas.
   * https://www.funretrospectives.com/
   * https://luis-goncalves.com/agile-retrospectives-ideas-exercises/
   * https://agilestrides.com/blog/40-ideas-to-spice-up-your-retrospective/
+
+## Agile organisation
+* Bosh: https://corporate-rebels.com/transforming-bosch/
+* SpaceX: https://cliffberg.medium.com/spacexs-use-of-agile-methods-c63042178a33
+* Tesla: 
+  * https://www.linkedin.com/pulse/insights-agile-tesla-joe-justice-hào-lǐ/
+  * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
