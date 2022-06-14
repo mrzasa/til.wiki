@@ -52,7 +52,9 @@
 
 ## Książki
 
+### Agile
 * Chrapko. Scrum. O zwinnym zarządzaniu projektami - bardzo dobrze napisana polska ksiażka o Scrumie. Ciekawa i osadzona w naszych realiach.
+* Appelo. Management 3.0 - szerokie spojrzenie na zwinne zarządzanie, wiele odniesień do teorii systemów.
 * Sutherland. Scrum Czyli jak robić dwa razy więcej dwa razy szybciej - ksiażka twórcy Scruma, ciekawe opis, trochę amerykańskiej przesady. Warto przeczytać.
 * Derby, Larsen. Agile Retrospectives: Making Good Teams Great - klasyczna książka do retrospektywach
 * Cohn. Agile estimating and planning
@@ -60,4 +62,9 @@
 * Hammarberg, Sunden. Kanban
 * Kniberg. Scrum & XP from the Trenches - bardzo ciekawy opis eksperymentowania ze Scrumem (do pobrania za darmo)
 * Kniberg. Kanban and Scrum – making the most of both
+* Forsgren, Humble, Kim. Accelerate: The Science of Lean Software and DevOps
+
+### Zarządzanie - inne
+* Buckingham, Coffman. Po pierwsze, złam wszelkie zasady.
+* Lowney. Heroiczne przywództwo.
 
