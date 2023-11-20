@@ -46,6 +46,9 @@
 * Tesla: 
   * https://www.linkedin.com/pulse/insights-agile-tesla-joe-justice-hào-lǐ/
   * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
+* Saab Gripen JAS 39E
+  * https://www.designsociety.org/publication/40603/AGILE+BEYOND+SOFTWARE+-+A+STUDY+OF+A+LARGE+SCALE+AGILE+INITIATIVE
+  * https://www.scruminc.com/wp-content/uploads/2015/09/Release-version_Owning-the-Sky-with-Agile.pdf
 
 
 ## Remote work
