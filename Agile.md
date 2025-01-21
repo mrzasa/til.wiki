@@ -44,7 +44,6 @@
 * Bosh: https://corporate-rebels.com/transforming-bosch/
 * SpaceX: https://cliffberg.medium.com/spacexs-use-of-agile-methods-c63042178a33
 * Tesla: 
-  * https://www.linkedin.com/pulse/insights-agile-tesla-joe-justice-hào-lǐ/
   * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
 * Saab Gripen JAS 39E
   * https://www.designsociety.org/publication/40603/AGILE+BEYOND+SOFTWARE+-+A+STUDY+OF+A+LARGE+SCALE+AGILE+INITIATIVE
