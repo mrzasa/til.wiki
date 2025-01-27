@@ -48,6 +48,9 @@
 * Saab Gripen JAS 39E
   * https://www.designsociety.org/publication/40603/AGILE+BEYOND+SOFTWARE+-+A+STUDY+OF+A+LARGE+SCALE+AGILE+INITIATIVE
   * https://www.scruminc.com/wp-content/uploads/2015/09/Release-version_Owning-the-Sky-with-Agile.pdf
+* ING
+  * https://www.mckinsey.com/industries/financial-services/our-insights/ings-agile-transformation
+  * https://www.ing.com/Newsroom/News/Squads-sprints-and-stand-ups.htm
 
 
 ## Remote work
