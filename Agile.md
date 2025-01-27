@@ -35,6 +35,7 @@
 ## Retrospectives
 
 * [Fun retrospectives](http://www.funretrospectives.com/)
+* [Games for teaching agile](https://tastycupcakes.org/)
 
 ## Case studies
 
@@ -43,8 +44,6 @@
 * [Lonely Planet](http://lunatractor.com/not-just-an-it-thing-our-book/lonely-planet-legal-affairs-smart-people-lean-work-practices-innovation/)
 * Bosh: https://corporate-rebels.com/transforming-bosch/
 * SpaceX: https://cliffberg.medium.com/spacexs-use-of-agile-methods-c63042178a33
-* Tesla: 
-  * https://fullycharged.show/blog/the-tesla-principle-speed-and-agility-in-the-automotive-industry/
 * Saab Gripen JAS 39E
   * https://www.designsociety.org/publication/40603/AGILE+BEYOND+SOFTWARE+-+A+STUDY+OF+A+LARGE+SCALE+AGILE+INITIATIVE
   * https://www.scruminc.com/wp-content/uploads/2015/09/Release-version_Owning-the-Sky-with-Agile.pdf
