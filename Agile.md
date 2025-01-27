@@ -14,10 +14,10 @@
 
 ## Scrum
 
-* [Scrum guide](http://www.scrumguides.org/scrum-guide.html
+* [Scrum guide](http://www.scrumguides.org/scrum-guide.html)
 * Fowler: [It's not just standing up](http://martinfowler.com/articles/itsNotJustStandingUp.html) daily scrums patterns
 * Fowler: [Flaccid Scrum](https://martinfowler.com/bliki/FlaccidScrum.html) causes of problems with Scrum
-* [Video kurs z CollabNet] (http://www.collab.net/services/training/agile_e-learning) Scrum basics explained
+* [CollabNet video course](http://www.collab.net/services/training/agile_e-learning) Scrum basics explained
 * Atlassian: [The Wrong way do to Agile](https://www.youtube.com/watch?v=HsB0UZR7XvE&list=PLaD4FvsFdarQytrGAmCo2qW_rAWcfBKeV) - funny videos of how not to _do agile_
 * [Professional Scrum Master I certificate(PSM I)](https://www.scrum.org/Assessments/Professional-Scrum-Master-Assessments)
 
