@@ -99,6 +99,7 @@
 * [Agile is Dead • Pragmatic Dave Thomas](https://youtu.be/a-BOSpxYJ9M) what agile really means. Funny and wise.
 * [Software, Faster • Dan North](https://youtu.be/USc-yLHXNUg)
 * [Governing Agile Delivery • Dan North](https://youtu.be/wG-zBVl0A4g)
+* [Agile in the Oil & Gas Industry • Paweł Feliński](https://www.youtube.com/watch?v=p7uVvrxJ93s)
 
 ## MVP
 
