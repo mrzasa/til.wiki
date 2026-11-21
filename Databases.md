@@ -62,6 +62,9 @@ http://shiroyasha.io/advisory-locks-and-how-to-use-them.html
 
 You lock a number (or a pair of numbers) in the database at session or transaction level. Your app needs to provide those numbers and semantics of the lock. Using that you have a reliable lock in your application without locking a table/record for writing in other places in the app. 
 
+It's not compatible with connection pooling via PGBouncer (at least the session-level locks)
+* https://github.com/ClosureTree/with_advisory_lock/issues/43
+* https://www.pgbouncer.org/features.html
 
 ## Postgres add column with default
 
@@ -103,6 +106,7 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * http://rhaas.blogspot.com/2018/01/do-or-undo-there-is-no-vacuum.html
 * http://rhaas.blogspot.com/2017/12/mvcc-and-vacuum.html
 * http://amitkapila16.blogspot.com/2015/03/different-approaches-for-mvcc-used-in.html
+* https://www.cs.cmu.edu/~pavlo/blog/2023/04/the-part-of-postgresql-we-hate-the-most.html
 
 ## Consistency, isolation, determinism
 
@@ -160,4 +164,53 @@ http://kejser.org/clustered-indexes-vs-heaps/
 * https://medium.com/@kousiknath/data-structures-database-storage-internals-1f5ed3619d43
 * https://queue.acm.org/detail.cfm?id=1563874 - what is "Big data" what can do wrong
 * https://queue.acm.org/detail.cfm?id=2696453 - chose DB based on required access model
+
+## Postgres Internals and handling large tables
+* https://boringsql.com/visualizers/ -> nice database visualisations
+* Heap page layout: 
+  * https://www.interdb.jp/pg/pgsql01/03.html
+  * https://levelup.gitconnected.com/postgresql-deep-dive-the-anatomy-of-disk-file-and-page-layout-part-2-9b6fb7ede383
+  * https://boringsql.com/posts/inside-the-8kb-page/
+  * https://medium.com/@pranavt84/postgresql-page-structure-a-deep-dive-e82094a613de
+  * https://en.wikibooks.org/wiki/PostgreSQL/Page_Layout
+* HOT 
+  * https://www.interdb.jp/pg/pgsql07/01.html
+  * https://dev.to/mongodb/no-hot-updates-on-jsonb-13k7
+* BTrees
+  * https://www.postgresql.fastware.com/pzone/2025-01-understanding-the-mechanics-of-postgresql-b-tree-indexes
+  * https://habr.com/en/companies/postgrespro/articles/443284/
+  * https://postgrespro.com/blog/pgsql/4161516
+* autovacuum
+  * https://percona.community/blog/2026/07/01/postgresql-autovacuum-internals-benchmark
+  * https://www.red-gate.com/simple-talk/databases/postgresql/uncovering-the-mysteries-of-postgresql-auto-vacuum/
+  * https://www.interdb.jp/pg/pgsql06/01.html
+  * https://pganalyze.com/blog/visualizing-and-tuning-postgres-autovacuum
+  * https://www.netdata.cloud/guides/postgres/postgres-autovacuum-not-running/
+  * https://www.netdata.cloud/guides/postgres/postgres-dead-tuples-piling-up/
+* reads causing writes
+  * https://kushalacharya.info.np/writing/beyond-the-query-postgres
+  * noop write https://www.percona.com/blog/a-tale-of-two-databases-no-op-updates-in-postgresql-and-mysql/
+  * https://www.enterprisedb.com/blog/impact-full-page-writes
+  * https://postgres.fm/episodes/reads-causing-writes
+* fillfactor
+  * https://www.cybertec-postgresql.com/en/what-is-fillfactor-and-how-does-it-affect-postgresql-performance/
+* UUID handling
+  * https://www.enterprisedb.com/blog/sequential-uuid-generators
+  * https://dev.to/umangsinha12/postgresql-uuid-performance-benchmarking-random-v4-and-time-based-v7-uuids-n9b
+* WAL and checkpoints
+  * https://www.cybertec-postgresql.com/en/postgresql-what-is-a-checkpoint/
+  * https://www.percona.com/blog/postgresql-checkpoints-buffers-and-wal-usage-with-percona-monitoring-and-management/
+  * https://www.interdb.jp/pg/pgsql09/07.html
+  * https://www.percona.com/blog/importance-of-tuning-checkpoint-in-postgresql/
+  * https://postgrespro.com/blog/pgsql/5967965
+  * https://www.enterprisedb.com/blog/basics-tuning-checkpoints
+* visibility
+  * https://www.highgo.ca/2024/04/19/a-deeper-look-inside-postgresql-visibility-check-mechanism/
+* bloat
+  * https://medium.com/@jramcloud1/understanding-and-managing-bloating-in-postgresql-a-complete-guide-for-dbas-95f50670b488
+* write amplification
+  * https://medium.com/@Nexumo_/7-postgres-write-amplification-fixes-before-after-0605fa4009b1 
+  * https://www.percona.com/blog/benchmarking-postgresql-the-hidden-cost-of-over-indexing/
+  * https://dev.to/godofgeeks/write-amplification-in-databases-3b1e
+
 
